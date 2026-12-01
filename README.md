@@ -1,19 +1,30 @@
+# QGIS Desktop GIS
+
 **Student:** Dez Kennedy  
-Course: GIST 604B - Open Source GIS  
-Module 2: QGIS Desktop GIS  
-Assignment 2: Introduction to QGIS  
+**Course:** GIST 604B - Open Source GIS  
+**Module 2:** QGIS Desktop GIS  
+**Assignment 2:** Introduction to QGIS  
 University of Arizona  
 
-# Overview  
-This repository demonstrates the ability to build data preparation skills, perform real-world analysis workflows, and create professional-quality maps. This repository highlights the flexibility that QGIS provides across platforms. The projects and screenshots provided show analytic ability to perform advanced spatial anaylsis using QGIS.  
+## Project Description  
+This project demonstrates the ability to build data preparation skills, perform real-world analysis workflows, and create professional-quality maps. Additionally, it highlights the flexibility that QGIS provides across platforms. The projects and screenshots provided show analytic ability to perform advanced spatial analysis using QGIS.  
 
-The various types of GIS skills practiced in this repository include basic map layouts, visualizing data, working with rasters and vectors, working with attribute tables, map projections, importing CSV spreadsheets, map analysis, and visualizing 3D data.  
-
-## Software Environment  
+## Tools and Technologies 
 - QGIS Version Used: 3.44.15-2  
 - Windows Operating System  
 - No plugins used  
 
+## What I did
+- Used Print Layout for basic map formatting and changed QGIS project variables
+- Created a thematic map and copy and pasted styles between layers
+- Worked with coordinate reference systems and learned to project layers
+- Made basic queries on attributes tables and joins
+- I used data Source Manager to import Delimited Text files like CSVs 
+- Created filters to temporarily exclude certain features from computation  
+- Created buffers around points
+- Used expressions to group multiple attribute values into a single category  
+- Used expressions to visualize 3D data
+  
 ## Completed Tutorials  
 - [Making a Map](https://www.qgistutorials.com/en/docs/3/making_a_map.html)  
 - [Working with Projections](https://www.qgistutorials.com/en/docs/3/working_with_projections.html)  
@@ -24,24 +35,14 @@ The various types of GIS skills practiced in this repository include basic map l
 - [Performing Table Joins](https://www.qgistutorials.com/en/docs/3/performing_table_joins.html)  
 - [Performing Spatial Joins](https://www.qgistutorials.com/en/docs/3/performing_spatial_joins.html)  
 - [Performing Spatial Queries](https://www.qgistutorials.com/en/docs/3/performing_spatial_queries.html)   
-- [Styling Contours in 3D](https://www.qgistutorials.com/en/docs/3/contour_3d_styling.html)  
+- [Styling Contours in 3D](https://www.qgistutorials.com/en/docs/3/contour_3d_styling.html)   
 
-## Skills Demonstrated
-- Using Print Layout for basic map formatting  
-- Changing QGIS project variables  
-- Creating thematic Maps  
-    * Copying/pasting styles between layers  
-- Working with coordinate reference systems and reprojecting layers  
-- Making basic queries on attributes  
-    * Attribute table editing and joins  
-- Adding additional columns to a layer's attribute table  
-- Using Data Source Manager to import Delimited Text files like CSVs  
-- Using expressions to group multiple attribute values into a single category  
-- Creating filters to temporarily exclude certain features from computation  
-- Creating buffers around points  
-- Using expressions to visualize 3D data  
+## How to View / Run 
+- All the projects are .qpgz files and can only be viewed on [QGIS](https://qgis.org/).
+- To complete these tutorials, go to [QGIS Tutorials](https://www.qgistutorials.com/en/index.html#) after downloading and installing QGIS on your computer. QGIS is open source and platform-independent. For assistance with installation, please utilize the [Installation Guide](https://qgis.org/resources/installation-guide/)
 
-## Reflection
-Concepts that became clearer through hands-on work was the [Basic Vector Styling](https://www.qgistutorials.com/en/docs/3/basic_vector_styling.html) tutorial. I could take my ArcGIS workflow and apply it directly to my new workflow. Once I got the basics of styling down, I felt confident tweaking layers to be more pleasing to the eye on a white background. What I found challenging was using new software for GIS analysis. I consider myself a creature of habit, and I have gotten very comfortable navigating ArcGIS. While the workflow in QGIS was fairly similar and at times familiar, using a new tool slowed me down a little, which was frustrating. While I'm unsure how I would personally use these tools, I assume tech start-up companies and private organizations would use this platform. I assumed ArcGIS was the industry standard, but I can see the appeal of using QGIS since it's a free, open-source platform with dedicated tutorials anyone can use. 
-
+## Repository Structure
+The key folders and files are listed below. The output files has a corresponding project folder.
+- outputs/
+- projects/
 
