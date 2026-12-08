@@ -16,12 +16,12 @@ This project demonstrates the ability to build data preparation skills, perform 
 
 ## What I did
 - Used Print Layout for basic map formatting and changed QGIS project variables
-- Created a thematic map and copy and pasted styles between layers
-- Worked with coordinate reference systems and learned to project layers
+- Created a thematic map and pasted various styles between layers
+- Worked with various coordinate reference systems and learned to project layers
 - Made basic queries on attributes tables and joins
-- I used data Source Manager to import Delimited Text files like CSVs 
+- Used data Source Manager to import delimited text files like CSVs 
 - Created filters to temporarily exclude certain features from computation  
-- Created buffers around points
+- Created buffers around points of choice
 - Used expressions to group multiple attribute values into a single category  
 - Used expressions to visualize 3D data
   
@@ -38,11 +38,35 @@ This project demonstrates the ability to build data preparation skills, perform 
 - [Styling Contours in 3D](https://www.qgistutorials.com/en/docs/3/contour_3d_styling.html)   
 
 ## How to View / Run 
-- All the projects are .qpgz files and can only be viewed on [QGIS](https://qgis.org/).
 - To complete these tutorials, go to [QGIS Tutorials](https://www.qgistutorials.com/en/index.html#) after downloading and installing QGIS on your computer. QGIS is open source and platform-independent. For assistance with installation, please utilize the [Installation Guide](https://qgis.org/resources/installation-guide/)
+- All the projects are .qpgz files and can only be viewed on [QGIS](https://qgis.org/).
 
 ## Repository Structure
 The key folders and files are listed below. The output files has a corresponding project folder.
-- outputs/
-- projects/
+
+    .
+    ├── README.md
+    ├── projects/
+    │   ├── making_a_map_Kennedy.qgz
+    │   ├── working_with_projections_Kennedy.qgz
+    │   ├── working_with_attributes_Kennedy.qgz
+    │   ├── importing_spreadsheets_csv_Kennedy.qgz
+    │   ├── basic_vector_styling_Kennedy.qgz
+    │   ├── basic_raster_styling_analysis_KennedyE.qgz
+    │   ├── performing_table_joins_Kennedy.qgz
+    │   ├── performing_spatial_joins_Kennedy.qgz
+    │   ├── performing_spatial_queries_Kennedy.qgz
+    │   └── chosen_tutorial_name_Kennedy.qgz
+    └── outputs/
+        ├── making_a_map_Kennedy.png
+        ├── working_with_projections_Kennedy.png
+        ├── working_with_attributes_Kennedy.png
+        ├── importing_spreadsheets_csv_Kennedy.png
+        ├── basic_vector_styling_Kennedy.png
+        ├── basic_raster_styling_analysis_Kennedy.png
+        ├── performing_table_joins_Kennedy.png
+        ├── performing_spatial_joins_Kennedy.png
+        ├── performing_spatial_queries_Kennedy.png
+        └── chosen_tutorial_name_Kennedy.png
+
 
