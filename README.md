@@ -3,7 +3,6 @@
 **Student:** Dez Kennedy  
 **Course:** GIST 604B - Open Source GIS  
 **Module 2:** QGIS Desktop GIS  
-**Assignment 2:** Introduction to QGIS  
 University of Arizona  
 
 ## Project Description  
